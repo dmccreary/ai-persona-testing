@@ -3,7 +3,7 @@ title: "Moment and Friction Prioritizer"
 description: "Prioritize journey opportunities by customer impact, frequency, severity, equity, evidence strength, and implementation risk."
 status: deployed
 quality_score: 98
-image: /sims/moment-friction-prioritizer/moment-friction-prioritizer.png
+image: sims/moment-friction-prioritizer/moment-friction-prioritizer.png
 og:image: /sims/moment-friction-prioritizer/moment-friction-prioritizer.png
 twitter:image: /sims/moment-friction-prioritizer/moment-friction-prioritizer.png
 social:

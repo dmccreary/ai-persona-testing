@@ -3,7 +3,7 @@ title: "Prompt Architecture Builder"
 description: "Construct a complete persona-evaluation prompt from objective, role, audience, context, task, constraints, criteria, and output components."
 status: deployed
 quality_score: 98
-image: /sims/prompt-architecture-builder/prompt-architecture-builder.png
+image: sims/prompt-architecture-builder/prompt-architecture-builder.png
 og:image: /sims/prompt-architecture-builder/prompt-architecture-builder.png
 twitter:image: /sims/prompt-architecture-builder/prompt-architecture-builder.png
 social:

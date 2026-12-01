@@ -3,7 +3,7 @@ title: "Reporting and Dashboard Design Studio"
 description: "Compose executive, persona-comparison, heat-map, and recommendation views that preserve evidence, confidence, disagreement, accessibility, and decision context."
 status: deployed
 quality_score: 98
-image: /sims/reporting-dashboard-studio/reporting-dashboard-studio.png
+image: sims/reporting-dashboard-studio/reporting-dashboard-studio.png
 og:image: /sims/reporting-dashboard-studio/reporting-dashboard-studio.png
 twitter:image: /sims/reporting-dashboard-studio/reporting-dashboard-studio.png
 social:

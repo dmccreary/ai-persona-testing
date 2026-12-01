@@ -3,7 +3,7 @@ title: "Segmentation Basis Classifier"
 description: "Classify customer evidence by segmentation basis and judge whether the proposed difference is decision-relevant and actionable."
 status: deployed
 quality_score: 98
-image: /sims/segmentation-basis-classifier/segmentation-basis-classifier.png
+image: sims/segmentation-basis-classifier/segmentation-basis-classifier.png
 og:image: /sims/segmentation-basis-classifier/segmentation-basis-classifier.png
 twitter:image: /sims/segmentation-basis-classifier/segmentation-basis-classifier.png
 social:

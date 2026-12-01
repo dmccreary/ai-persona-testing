@@ -3,7 +3,7 @@ title: "Prompt Template Variable Workbench"
 description: "Implement a reusable prompt template by defining variables, validating inputs, locking stable instructions, and specifying missing-value behavior."
 status: deployed
 quality_score: 98
-image: /sims/prompt-template-workbench/prompt-template-workbench.png
+image: sims/prompt-template-workbench/prompt-template-workbench.png
 og:image: /sims/prompt-template-workbench/prompt-template-workbench.png
 twitter:image: /sims/prompt-template-workbench/prompt-template-workbench.png
 social:

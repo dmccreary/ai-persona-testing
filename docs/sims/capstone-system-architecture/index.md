@@ -3,7 +3,7 @@ title: "Capstone System Architecture"
 description: "Design an end-to-end capstone architecture integrating research, personas, prompts, agents, rubrics, graph memory, automation, human governance, validation, and reporting."
 status: deployed
 quality_score: 98
-image: /sims/capstone-system-architecture/capstone-system-architecture.png
+image: sims/capstone-system-architecture/capstone-system-architecture.png
 og:image: /sims/capstone-system-architecture/capstone-system-architecture.png
 twitter:image: /sims/capstone-system-architecture/capstone-system-architecture.png
 social:

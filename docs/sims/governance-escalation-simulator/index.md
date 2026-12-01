@@ -3,7 +3,7 @@ title: "Governance and Ethical Escalation Simulator"
 description: "Execute a governance workflow by assigning reviews, applying guardrails, preserving an audit trail, and escalating ethical concerns to an accountable decision owner."
 status: deployed
 quality_score: 98
-image: /sims/governance-escalation-simulator/governance-escalation-simulator.png
+image: sims/governance-escalation-simulator/governance-escalation-simulator.png
 og:image: /sims/governance-escalation-simulator/governance-escalation-simulator.png
 twitter:image: /sims/governance-escalation-simulator/governance-escalation-simulator.png
 social:

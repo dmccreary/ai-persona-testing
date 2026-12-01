@@ -3,7 +3,7 @@ title: "Agent Autonomy and Boundary Simulator"
 description: "Assess an agent action by consequence, reversibility, data sensitivity, tool scope, and required human approval."
 status: deployed
 quality_score: 98
-image: /sims/agent-autonomy-boundary/agent-autonomy-boundary.png
+image: sims/agent-autonomy-boundary/agent-autonomy-boundary.png
 og:image: /sims/agent-autonomy-boundary/agent-autonomy-boundary.png
 twitter:image: /sims/agent-autonomy-boundary/agent-autonomy-boundary.png
 social:

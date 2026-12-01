@@ -3,7 +3,7 @@ title: "Marketing Construct Evidence Lab"
 description: "Judge whether evidence supports a score for resonance, memorability, intent, credibility, relevance, differentiation, persuasion, or accessibility."
 status: deployed
 quality_score: 98
-image: /sims/marketing-construct-evidence/marketing-construct-evidence.png
+image: sims/marketing-construct-evidence/marketing-construct-evidence.png
 og:image: /sims/marketing-construct-evidence/marketing-construct-evidence.png
 twitter:image: /sims/marketing-construct-evidence/marketing-construct-evidence.png
 social:

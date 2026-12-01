@@ -3,7 +3,7 @@ title: "Evidence-to-Decision Trace"
 description: "Use a traceable workflow to convert evidence into risk, alternatives, decision, improvement hypothesis, implementation, validation, and learning."
 status: deployed
 quality_score: 98
-image: /sims/evidence-decision-trace/evidence-decision-trace.png
+image: sims/evidence-decision-trace/evidence-decision-trace.png
 og:image: /sims/evidence-decision-trace/evidence-decision-trace.png
 twitter:image: /sims/evidence-decision-trace/evidence-decision-trace.png
 social:

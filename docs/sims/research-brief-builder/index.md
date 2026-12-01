@@ -3,7 +3,7 @@ title: "Research Brief Builder"
 description: "Formulate a coherent research brief that connects a marketing decision to questions, objectives, scope, assumptions, constraints, and evidence criteria."
 status: deployed
 quality_score: 98
-image: /sims/research-brief-builder/research-brief-builder.png
+image: sims/research-brief-builder/research-brief-builder.png
 og:image: /sims/research-brief-builder/research-brief-builder.png
 twitter:image: /sims/research-brief-builder/research-brief-builder.png
 social:

@@ -3,7 +3,7 @@ title: "Multi-Agent Workflow Composer"
 description: "Construct a multi-agent workflow with bounded roles, validated handoffs, human review, exception paths, and an accountable final decision."
 status: deployed
 quality_score: 98
-image: /sims/multi-agent-workflow-composer/multi-agent-workflow-composer.png
+image: sims/multi-agent-workflow-composer/multi-agent-workflow-composer.png
 og:image: /sims/multi-agent-workflow-composer/multi-agent-workflow-composer.png
 twitter:image: /sims/multi-agent-workflow-composer/multi-agent-workflow-composer.png
 social:

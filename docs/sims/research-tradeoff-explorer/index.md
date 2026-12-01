@@ -3,7 +3,7 @@ title: "Sample, Time, Cost, and Claim Explorer"
 description: "Justify a research design by balancing sample size, turnaround time, cost, audience access, and the strength of the intended claim."
 status: deployed
 quality_score: 98
-image: /sims/research-tradeoff-explorer/research-tradeoff-explorer.png
+image: sims/research-tradeoff-explorer/research-tradeoff-explorer.png
 og:image: /sims/research-tradeoff-explorer/research-tradeoff-explorer.png
 twitter:image: /sims/research-tradeoff-explorer/research-tradeoff-explorer.png
 social:

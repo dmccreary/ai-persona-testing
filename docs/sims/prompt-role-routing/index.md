@@ -3,7 +3,7 @@ title: "Prompt Role Routing Lab"
 description: "Classify instructions by persona, moderator, reviewer, skeptic, or evaluation role and repair conflicting authority."
 status: deployed
 quality_score: 98
-image: /sims/prompt-role-routing/prompt-role-routing.png
+image: sims/prompt-role-routing/prompt-role-routing.png
 og:image: /sims/prompt-role-routing/prompt-role-routing.png
 twitter:image: /sims/prompt-role-routing/prompt-role-routing.png
 social:

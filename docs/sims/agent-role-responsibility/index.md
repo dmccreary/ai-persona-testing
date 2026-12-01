@@ -3,7 +3,7 @@ title: "Agent Role and Responsibility Map"
 description: "Differentiate persona, moderator, skeptic, expert reviewer, and synthesis responsibilities and detect conflicting authority."
 status: deployed
 quality_score: 100
-image: /sims/agent-role-responsibility/agent-role-responsibility.png
+image: sims/agent-role-responsibility/agent-role-responsibility.png
 og:image: /sims/agent-role-responsibility/agent-role-responsibility.png
 twitter:image: /sims/agent-role-responsibility/agent-role-responsibility.png
 social:

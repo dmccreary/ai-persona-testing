@@ -3,7 +3,7 @@ title: "Need and Driver Trade-Off Map"
 description: "Organize emotional drivers, functional needs, and social needs into a causal network that explains a persona's competing priorities."
 status: deployed
 quality_score: 100
-image: /sims/need-driver-tradeoff-map/need-driver-tradeoff-map.png
+image: sims/need-driver-tradeoff-map/need-driver-tradeoff-map.png
 og:image: /sims/need-driver-tradeoff-map/need-driver-tradeoff-map.png
 twitter:image: /sims/need-driver-tradeoff-map/need-driver-tradeoff-map.png
 social:

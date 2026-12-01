@@ -1,11 +1,13 @@
 ---
 title: AI Persona Testing
 description: Learn to build evidence-aware AI persona testing systems for marketing research without programming.
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
 twitter:image: /img/cover.png
 hide:
   - toc
+social:
+  cards: false
 ---
 <style>
 .md-content__inner h1 {display: none !important;}

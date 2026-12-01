@@ -3,7 +3,7 @@ title: "Persona Release Quality Gate"
 description: "Execute a persona release workflow using documentation review, test cases, acceptance tests, benchmark comparison, approval, versioning, and rollback."
 status: deployed
 quality_score: 98
-image: /sims/persona-release-quality-gate/persona-release-quality-gate.png
+image: sims/persona-release-quality-gate/persona-release-quality-gate.png
 og:image: /sims/persona-release-quality-gate/persona-release-quality-gate.png
 twitter:image: /sims/persona-release-quality-gate/persona-release-quality-gate.png
 social:

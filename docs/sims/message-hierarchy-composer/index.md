@@ -3,7 +3,7 @@ title: "Message Hierarchy Composer"
 description: "Compose and test a message hierarchy connecting value proposition, product messaging, proof, qualification, tone, and action for a selected persona and journey stage."
 status: deployed
 quality_score: 98
-image: /sims/message-hierarchy-composer/message-hierarchy-composer.png
+image: sims/message-hierarchy-composer/message-hierarchy-composer.png
 og:image: /sims/message-hierarchy-composer/message-hierarchy-composer.png
 twitter:image: /sims/message-hierarchy-composer/message-hierarchy-composer.png
 social:

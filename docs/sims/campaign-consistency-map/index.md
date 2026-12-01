@@ -3,7 +3,7 @@ title: "Cross-Channel Campaign Consistency Map"
 description: "Compare campaign assets across channels for message continuity, appropriate adaptation, proof, tone, audience, and action."
 status: deployed
 quality_score: 100
-image: /sims/campaign-consistency-map/campaign-consistency-map.png
+image: sims/campaign-consistency-map/campaign-consistency-map.png
 og:image: /sims/campaign-consistency-map/campaign-consistency-map.png
 twitter:image: /sims/campaign-consistency-map/campaign-consistency-map.png
 social:

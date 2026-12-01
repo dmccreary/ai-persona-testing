@@ -3,7 +3,7 @@ title: "Prompt Instruction Quality Auditor"
 description: "Critique a persona-evaluation prompt for objective alignment, role separation, context quality, task clarity, constraints, criteria, output structure, and uncertainty handling."
 status: deployed
 quality_score: 98
-image: /sims/prompt-instruction-auditor/prompt-instruction-auditor.png
+image: sims/prompt-instruction-auditor/prompt-instruction-auditor.png
 og:image: /sims/prompt-instruction-auditor/prompt-instruction-auditor.png
 twitter:image: /sims/prompt-instruction-auditor/prompt-instruction-auditor.png
 social:

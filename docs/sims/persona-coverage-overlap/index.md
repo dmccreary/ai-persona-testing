@@ -3,7 +3,7 @@ title: "Portfolio Coverage and Overlap Explorer"
 description: "Assess a persona portfolio for meaningful differentiation, redundant overlap, decision coverage, diversity, and influence balance."
 status: deployed
 quality_score: 100
-image: /sims/persona-coverage-overlap/persona-coverage-overlap.png
+image: sims/persona-coverage-overlap/persona-coverage-overlap.png
 og:image: /sims/persona-coverage-overlap/persona-coverage-overlap.png
 twitter:image: /sims/persona-coverage-overlap/persona-coverage-overlap.png
 social:

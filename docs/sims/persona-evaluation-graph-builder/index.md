@@ -3,7 +3,7 @@ title: "Persona Evaluation Knowledge Graph Builder"
 description: "Construct a provenance-rich evaluation graph linking personas, assets, goals, pain points, reactions, evidence, risks, and recommendations."
 status: deployed
 quality_score: 100
-image: /sims/persona-evaluation-graph-builder/persona-evaluation-graph-builder.png
+image: sims/persona-evaluation-graph-builder/persona-evaluation-graph-builder.png
 og:image: /sims/persona-evaluation-graph-builder/persona-evaluation-graph-builder.png
 twitter:image: /sims/persona-evaluation-graph-builder/persona-evaluation-graph-builder.png
 social:

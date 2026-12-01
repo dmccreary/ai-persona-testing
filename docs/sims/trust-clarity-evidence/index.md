@@ -3,7 +3,7 @@ title: "Trust and Clarity Evidence Lab"
 description: "Justify trust and clarity ratings using anchored dimensions, supporting evidence, confidence, persona context, and noncompensatory concerns."
 status: deployed
 quality_score: 98
-image: /sims/trust-clarity-evidence/trust-clarity-evidence.png
+image: sims/trust-clarity-evidence/trust-clarity-evidence.png
 og:image: /sims/trust-clarity-evidence/trust-clarity-evidence.png
 twitter:image: /sims/trust-clarity-evidence/trust-clarity-evidence.png
 social:

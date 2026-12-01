@@ -3,7 +3,7 @@ title: "Parallel\u2013Sequential Trade-Off Explorer"
 description: "Justify parallel, sequential, or hybrid execution based on task dependency, independence, latency, cost, contamination, and error propagation."
 status: deployed
 quality_score: 98
-image: /sims/parallel-sequential-explorer/parallel-sequential-explorer.png
+image: sims/parallel-sequential-explorer/parallel-sequential-explorer.png
 og:image: /sims/parallel-sequential-explorer/parallel-sequential-explorer.png
 twitter:image: /sims/parallel-sequential-explorer/parallel-sequential-explorer.png
 social:

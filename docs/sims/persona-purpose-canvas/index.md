@@ -3,7 +3,7 @@ title: "Persona Purpose Canvas"
 description: "Formulate a bounded persona purpose connecting a customer pattern, use context, evaluation task, decision, and explicit exclusions."
 status: deployed
 quality_score: 98
-image: /sims/persona-purpose-canvas/persona-purpose-canvas.png
+image: sims/persona-purpose-canvas/persona-purpose-canvas.png
 og:image: /sims/persona-purpose-canvas/persona-purpose-canvas.png
 twitter:image: /sims/persona-purpose-canvas/persona-purpose-canvas.png
 social:

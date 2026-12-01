@@ -3,7 +3,7 @@ title: "Persona Consistency Test Bench"
 description: "Compare repeated persona responses and distinguish harmless variation, context-sensitive change, behavioral inconsistency, and loss of character fidelity."
 status: deployed
 quality_score: 98
-image: /sims/persona-consistency-test-bench/persona-consistency-test-bench.png
+image: sims/persona-consistency-test-bench/persona-consistency-test-bench.png
 og:image: /sims/persona-consistency-test-bench/persona-consistency-test-bench.png
 twitter:image: /sims/persona-consistency-test-bench/persona-consistency-test-bench.png
 social:

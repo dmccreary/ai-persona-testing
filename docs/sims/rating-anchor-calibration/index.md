@@ -3,7 +3,7 @@ title: "Rating Anchor Calibration Lab"
 description: "Apply anchored rating guidance to marketing evidence and calibrate disagreements among reviewers."
 status: deployed
 quality_score: 98
-image: /sims/rating-anchor-calibration/rating-anchor-calibration.png
+image: sims/rating-anchor-calibration/rating-anchor-calibration.png
 og:image: /sims/rating-anchor-calibration/rating-anchor-calibration.png
 twitter:image: /sims/rating-anchor-calibration/rating-anchor-calibration.png
 social:

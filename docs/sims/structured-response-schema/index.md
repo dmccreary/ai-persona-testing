@@ -3,7 +3,7 @@ title: "Structured Response Schema Lab"
 description: "Design and validate an output schema containing observation, interpretation, rating, evidence, confidence, recommendation, rationale, citation, and missing-data fields."
 status: deployed
 quality_score: 98
-image: /sims/structured-response-schema/structured-response-schema.png
+image: sims/structured-response-schema/structured-response-schema.png
 og:image: /sims/structured-response-schema/structured-response-schema.png
 twitter:image: /sims/structured-response-schema/structured-response-schema.png
 social:

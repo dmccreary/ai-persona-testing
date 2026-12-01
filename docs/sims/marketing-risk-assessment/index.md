@@ -3,7 +3,7 @@ title: "Marketing Risk Assessment Lab"
 description: "Assess marketing risks using severity, likelihood, detectability, affected audience, evidence quality, and confidence."
 status: deployed
 quality_score: 98
-image: /sims/marketing-risk-assessment/marketing-risk-assessment.png
+image: sims/marketing-risk-assessment/marketing-risk-assessment.png
 og:image: /sims/marketing-risk-assessment/marketing-risk-assessment.png
 twitter:image: /sims/marketing-risk-assessment/marketing-risk-assessment.png
 social:

@@ -3,7 +3,7 @@ title: "Customer State Transition Explorer"
 description: "Explain how experience, value, trust, price, changing needs, and service recovery can move customers among new, loyal, lapsed, budget, and premium states."
 status: deployed
 quality_score: 98
-image: /sims/customer-state-transition/customer-state-transition.png
+image: sims/customer-state-transition/customer-state-transition.png
 og:image: /sims/customer-state-transition/customer-state-transition.png
 twitter:image: /sims/customer-state-transition/customer-state-transition.png
 social:

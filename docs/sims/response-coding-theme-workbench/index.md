@@ -3,7 +3,7 @@ title: "Response Coding and Theme Workbench"
 description: "Organize persona response excerpts into evidence-linked codes and themes while preserving counterexamples and reviewer disagreement."
 status: deployed
 quality_score: 98
-image: /sims/response-coding-theme-workbench/response-coding-theme-workbench.png
+image: sims/response-coding-theme-workbench/response-coding-theme-workbench.png
 og:image: /sims/response-coding-theme-workbench/response-coding-theme-workbench.png
 twitter:image: /sims/response-coding-theme-workbench/response-coding-theme-workbench.png
 social:

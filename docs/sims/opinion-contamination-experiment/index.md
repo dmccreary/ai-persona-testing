@@ -3,7 +3,7 @@ title: "Opinion Contamination Experiment"
 description: "Compare independent and socially exposed persona responses to identify anchoring, convergence, and preserved disagreement."
 status: deployed
 quality_score: 100
-image: /sims/opinion-contamination-experiment/opinion-contamination-experiment.png
+image: sims/opinion-contamination-experiment/opinion-contamination-experiment.png
 og:image: /sims/opinion-contamination-experiment/opinion-contamination-experiment.png
 twitter:image: /sims/opinion-contamination-experiment/opinion-contamination-experiment.png
 social:

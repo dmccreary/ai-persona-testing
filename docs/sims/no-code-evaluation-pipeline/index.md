@@ -3,7 +3,7 @@ title: "Governed No-Code Evaluation Pipeline"
 description: "Implement a no-code evaluation pipeline with validation, independent agents, human gates, exception handling, audit records, and graph updates."
 status: deployed
 quality_score: 98
-image: /sims/no-code-evaluation-pipeline/no-code-evaluation-pipeline.png
+image: sims/no-code-evaluation-pipeline/no-code-evaluation-pipeline.png
 og:image: /sims/no-code-evaluation-pipeline/no-code-evaluation-pipeline.png
 twitter:image: /sims/no-code-evaluation-pipeline/no-code-evaluation-pipeline.png
 social:

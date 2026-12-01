@@ -3,7 +3,7 @@ title: "Context Budget Laboratory"
 description: "Prioritize and compress prompt context while preserving instructions, verified facts, persona fidelity, criteria, uncertainty, and source traceability."
 status: deployed
 quality_score: 98
-image: /sims/context-budget-lab/context-budget-lab.png
+image: sims/context-budget-lab/context-budget-lab.png
 og:image: /sims/context-budget-lab/context-budget-lab.png
 twitter:image: /sims/context-budget-lab/context-budget-lab.png
 social:

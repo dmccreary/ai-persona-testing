@@ -3,7 +3,7 @@ title: "Persona Drift Monitor"
 description: "Examine persona behavior across versions and identify factual, goal, expertise, preference, and tone drift."
 status: deployed
 quality_score: 100
-image: /sims/persona-drift-monitor/persona-drift-monitor.png
+image: sims/persona-drift-monitor/persona-drift-monitor.png
 og:image: /sims/persona-drift-monitor/persona-drift-monitor.png
 twitter:image: /sims/persona-drift-monitor/persona-drift-monitor.png
 social:

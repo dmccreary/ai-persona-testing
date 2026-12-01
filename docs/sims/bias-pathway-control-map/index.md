@@ -3,7 +3,7 @@ title: "Bias Pathway and Control Map"
 description: "Attribute a biased research outcome to model, persona selection, cultural assumptions, researcher interpretation, or automation design and select an appropriate control."
 status: deployed
 quality_score: 100
-image: /sims/bias-pathway-control-map/bias-pathway-control-map.png
+image: sims/bias-pathway-control-map/bias-pathway-control-map.png
 og:image: /sims/bias-pathway-control-map/bias-pathway-control-map.png
 twitter:image: /sims/bias-pathway-control-map/bias-pathway-control-map.png
 social:

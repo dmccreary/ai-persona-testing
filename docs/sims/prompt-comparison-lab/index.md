@@ -3,7 +3,7 @@ title: "Controlled Prompt Comparison Lab"
 description: "Compare two prompt versions across quality dimensions, repeated runs, and failure severity, then justify a release decision."
 status: deployed
 quality_score: 100
-image: /sims/prompt-comparison-lab/prompt-comparison-lab.png
+image: sims/prompt-comparison-lab/prompt-comparison-lab.png
 og:image: /sims/prompt-comparison-lab/prompt-comparison-lab.png
 twitter:image: /sims/prompt-comparison-lab/prompt-comparison-lab.png
 social:

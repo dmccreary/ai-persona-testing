@@ -3,7 +3,7 @@ title: "Customer Job Statement Builder"
 description: "Formulate an evidence-grounded customer job statement containing circumstance, desired progress, functional outcome, emotional outcome, and social responsibility."
 status: deployed
 quality_score: 98
-image: /sims/customer-job-statement-builder/customer-job-statement-builder.png
+image: sims/customer-job-statement-builder/customer-job-statement-builder.png
 og:image: /sims/customer-job-statement-builder/customer-job-statement-builder.png
 twitter:image: /sims/customer-job-statement-builder/customer-job-statement-builder.png
 social:

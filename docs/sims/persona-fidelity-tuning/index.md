@@ -3,7 +3,7 @@ title: "Persona Fidelity Tuning Lab"
 description: "Differentiate task-relevant persona evidence from decorative realism, unsupported assumptions, and stereotype risk."
 status: deployed
 quality_score: 98
-image: /sims/persona-fidelity-tuning/persona-fidelity-tuning.png
+image: sims/persona-fidelity-tuning/persona-fidelity-tuning.png
 og:image: /sims/persona-fidelity-tuning/persona-fidelity-tuning.png
 twitter:image: /sims/persona-fidelity-tuning/persona-fidelity-tuning.png
 social:

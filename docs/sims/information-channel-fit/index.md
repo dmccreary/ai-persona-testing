@@ -3,7 +3,7 @@ title: "Information and Channel Fit Lab"
 description: "Use persona information needs, media habits, channel preferences, technology comfort, context, and accessibility requirements to choose an appropriate communication path."
 status: deployed
 quality_score: 98
-image: /sims/information-channel-fit/information-channel-fit.png
+image: sims/information-channel-fit/information-channel-fit.png
 og:image: /sims/information-channel-fit/information-channel-fit.png
 twitter:image: /sims/information-channel-fit/information-channel-fit.png
 social:

@@ -3,7 +3,7 @@ title: "Page Task and Evidence Explorer"
 description: "Examine how page hierarchy, content, proof, navigation, and friction support or block a persona's task."
 status: deployed
 quality_score: 98
-image: /sims/page-task-evidence-explorer/page-task-evidence-explorer.png
+image: sims/page-task-evidence-explorer/page-task-evidence-explorer.png
 og:image: /sims/page-task-evidence-explorer/page-task-evidence-explorer.png
 twitter:image: /sims/page-task-evidence-explorer/page-task-evidence-explorer.png
 social:

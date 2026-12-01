@@ -3,7 +3,7 @@ title: "Brand Strategy Alignment Map"
 description: "Examine alignment among positioning, promise, identity, personality, voice, tone, value proposition, product messaging, hierarchy, assets, and customer evidence."
 status: deployed
 quality_score: 100
-image: /sims/brand-strategy-alignment/brand-strategy-alignment.png
+image: sims/brand-strategy-alignment/brand-strategy-alignment.png
 og:image: /sims/brand-strategy-alignment/brand-strategy-alignment.png
 twitter:image: /sims/brand-strategy-alignment/brand-strategy-alignment.png
 social:

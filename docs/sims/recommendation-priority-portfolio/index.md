@@ -3,7 +3,7 @@ title: "Recommendation Priority Portfolio"
 description: "Prioritize recommendations using risk, business impact, implementation effort, evidence confidence, dependencies, equity, and learning value."
 status: deployed
 quality_score: 98
-image: /sims/recommendation-priority-portfolio/recommendation-priority-portfolio.png
+image: sims/recommendation-priority-portfolio/recommendation-priority-portfolio.png
 og:image: /sims/recommendation-priority-portfolio/recommendation-priority-portfolio.png
 twitter:image: /sims/recommendation-priority-portfolio/recommendation-priority-portfolio.png
 social:

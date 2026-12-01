@@ -3,7 +3,7 @@ title: "Context Contamination Laboratory"
 description: "Examine how shared opinions, hidden role instructions, and prior summaries alter agent independence and the interpretation of agreement."
 status: deployed
 quality_score: 98
-image: /sims/context-contamination-lab/context-contamination-lab.png
+image: sims/context-contamination-lab/context-contamination-lab.png
 og:image: /sims/context-contamination-lab/context-contamination-lab.png
 twitter:image: /sims/context-contamination-lab/context-contamination-lab.png
 social:

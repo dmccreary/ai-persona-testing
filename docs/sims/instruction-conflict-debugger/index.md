@@ -3,7 +3,7 @@ title: "Instruction Conflict Debugger"
 description: "Deconstruct a prompt into instruction sources, identify ambiguity and conflict, apply hierarchy, and select refusal, clarification, or execution."
 status: deployed
 quality_score: 98
-image: /sims/instruction-conflict-debugger/instruction-conflict-debugger.png
+image: sims/instruction-conflict-debugger/instruction-conflict-debugger.png
 og:image: /sims/instruction-conflict-debugger/instruction-conflict-debugger.png
 twitter:image: /sims/instruction-conflict-debugger/instruction-conflict-debugger.png
 social:

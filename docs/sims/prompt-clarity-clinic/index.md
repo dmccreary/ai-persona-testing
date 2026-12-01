@@ -3,7 +3,7 @@ title: "Prompt Specificity and Clarity Clinic"
 description: "Critique vague or conflicting prompt instructions and revise them into specific, clear, testable requirements."
 status: deployed
 quality_score: 98
-image: /sims/prompt-clarity-clinic/prompt-clarity-clinic.png
+image: sims/prompt-clarity-clinic/prompt-clarity-clinic.png
 og:image: /sims/prompt-clarity-clinic/prompt-clarity-clinic.png
 twitter:image: /sims/prompt-clarity-clinic/prompt-clarity-clinic.png
 social:

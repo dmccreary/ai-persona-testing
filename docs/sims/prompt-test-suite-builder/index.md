@@ -3,7 +3,7 @@ title: "Prompt Test Suite Builder"
 description: "Design a balanced prompt test suite with routine, boundary, missing-data, adversarial, persona-fidelity, and schema cases."
 status: deployed
 quality_score: 98
-image: /sims/prompt-test-suite-builder/prompt-test-suite-builder.png
+image: sims/prompt-test-suite-builder/prompt-test-suite-builder.png
 og:image: /sims/prompt-test-suite-builder/prompt-test-suite-builder.png
 twitter:image: /sims/prompt-test-suite-builder/prompt-test-suite-builder.png
 social:

@@ -3,7 +3,7 @@ title: "Evidence Triangulation Studio"
 description: "Validate a marketing claim by combining appropriately independent synthetic, behavioral, qualitative, quantitative, and expert evidence."
 status: deployed
 quality_score: 100
-image: /sims/evidence-triangulation-studio/evidence-triangulation-studio.png
+image: sims/evidence-triangulation-studio/evidence-triangulation-studio.png
 og:image: /sims/evidence-triangulation-studio/evidence-triangulation-studio.png
 twitter:image: /sims/evidence-triangulation-studio/evidence-triangulation-studio.png
 social:

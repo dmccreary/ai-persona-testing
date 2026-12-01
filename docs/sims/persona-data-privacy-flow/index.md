@@ -3,7 +3,7 @@ title: "Persona Data Privacy Flow"
 description: "Examine how personal data and sensitive attributes move from customer research into persona profiles, prompts, model providers, reports, and archives."
 status: deployed
 quality_score: 98
-image: /sims/persona-data-privacy-flow/persona-data-privacy-flow.png
+image: sims/persona-data-privacy-flow/persona-data-privacy-flow.png
 og:image: /sims/persona-data-privacy-flow/persona-data-privacy-flow.png
 twitter:image: /sims/persona-data-privacy-flow/persona-data-privacy-flow.png
 social:

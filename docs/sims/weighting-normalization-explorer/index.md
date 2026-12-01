@@ -3,7 +3,7 @@ title: "Weighting and Normalization Explorer"
 description: "Examine how weighting, normalization, missing data, and noncompensatory gates affect an evaluation result."
 status: deployed
 quality_score: 98
-image: /sims/weighting-normalization-explorer/weighting-normalization-explorer.png
+image: sims/weighting-normalization-explorer/weighting-normalization-explorer.png
 og:image: /sims/weighting-normalization-explorer/weighting-normalization-explorer.png
 twitter:image: /sims/weighting-normalization-explorer/weighting-normalization-explorer.png
 social:

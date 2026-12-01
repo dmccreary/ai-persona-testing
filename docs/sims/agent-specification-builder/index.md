@@ -3,7 +3,7 @@ title: "Agent Specification Builder"
 description: "Design a bounded AI agent specification connecting role, goal, instructions, context, memory, tools, output, autonomy, and boundaries."
 status: deployed
 quality_score: 98
-image: /sims/agent-specification-builder/agent-specification-builder.png
+image: sims/agent-specification-builder/agent-specification-builder.png
 og:image: /sims/agent-specification-builder/agent-specification-builder.png
 twitter:image: /sims/agent-specification-builder/agent-specification-builder.png
 social:

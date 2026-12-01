@@ -3,7 +3,7 @@ title: "Evidence-to-Claim Traceability Map"
 description: "Validate whether a marketing research claim is adequately supported by its source evidence, method, assumptions, and limitations."
 status: deployed
 quality_score: 100
-image: /sims/evidence-claim-traceability/evidence-claim-traceability.png
+image: sims/evidence-claim-traceability/evidence-claim-traceability.png
 og:image: /sims/evidence-claim-traceability/evidence-claim-traceability.png
 twitter:image: /sims/evidence-claim-traceability/evidence-claim-traceability.png
 social:

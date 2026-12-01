@@ -3,7 +3,7 @@ title: "Capability and Claim Boundary Explorer"
 description: "Judge whether an AI persona task supports brainstorming, directional insight, or a validated customer claim."
 status: deployed
 quality_score: 98
-image: /sims/capability-claim-boundary/capability-claim-boundary.png
+image: sims/capability-claim-boundary/capability-claim-boundary.png
 og:image: /sims/capability-claim-boundary/capability-claim-boundary.png
 twitter:image: /sims/capability-claim-boundary/capability-claim-boundary.png
 social:

@@ -3,7 +3,7 @@ title: "Visual Identity Evaluation Studio"
 description: "Assess a visual identity and logo across recognition, meaning, legibility, accessibility, scale, context, and brand alignment."
 status: deployed
 quality_score: 98
-image: /sims/visual-identity-evaluation/visual-identity-evaluation.png
+image: sims/visual-identity-evaluation/visual-identity-evaluation.png
 og:image: /sims/visual-identity-evaluation/visual-identity-evaluation.png
 twitter:image: /sims/visual-identity-evaluation/visual-identity-evaluation.png
 social:

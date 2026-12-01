@@ -3,7 +3,7 @@ title: "Baseline and Benchmark Comparison Explorer"
 description: "Compare an asset with valid baselines and benchmarks while detecting incompatible conditions and unstable differences."
 status: deployed
 quality_score: 100
-image: /sims/baseline-benchmark-explorer/baseline-benchmark-explorer.png
+image: sims/baseline-benchmark-explorer/baseline-benchmark-explorer.png
 og:image: /sims/baseline-benchmark-explorer/baseline-benchmark-explorer.png
 twitter:image: /sims/baseline-benchmark-explorer/baseline-benchmark-explorer.png
 social:

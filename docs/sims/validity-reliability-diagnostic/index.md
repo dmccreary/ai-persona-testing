@@ -3,7 +3,7 @@ title: "Validity and Reliability Diagnostic"
 description: "Distinguish threats to research validity from threats to research reliability and recommend an appropriate design correction."
 status: deployed
 quality_score: 98
-image: /sims/validity-reliability-diagnostic/validity-reliability-diagnostic.png
+image: sims/validity-reliability-diagnostic/validity-reliability-diagnostic.png
 og:image: /sims/validity-reliability-diagnostic/validity-reliability-diagnostic.png
 twitter:image: /sims/validity-reliability-diagnostic/validity-reliability-diagnostic.png
 social:

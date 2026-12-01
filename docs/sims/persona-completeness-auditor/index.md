@@ -3,7 +3,7 @@ title: "Persona Completeness Auditor"
 description: "Assess a persona for evidence quality, causal coherence, relevant specificity, privacy, and completeness for a stated use."
 status: deployed
 quality_score: 98
-image: /sims/persona-completeness-auditor/persona-completeness-auditor.png
+image: sims/persona-completeness-auditor/persona-completeness-auditor.png
 og:image: /sims/persona-completeness-auditor/persona-completeness-auditor.png
 twitter:image: /sims/persona-completeness-auditor/persona-completeness-auditor.png
 social:

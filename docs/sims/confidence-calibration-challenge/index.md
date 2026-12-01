@@ -3,7 +3,7 @@ title: "Confidence Calibration Challenge"
 description: "Assess evidence quality and assign a defensible confidence level with a specific uncertainty disclosure."
 status: deployed
 quality_score: 98
-image: /sims/confidence-calibration-challenge/confidence-calibration-challenge.png
+image: sims/confidence-calibration-challenge/confidence-calibration-challenge.png
 og:image: /sims/confidence-calibration-challenge/confidence-calibration-challenge.png
 twitter:image: /sims/confidence-calibration-challenge/confidence-calibration-challenge.png
 social:

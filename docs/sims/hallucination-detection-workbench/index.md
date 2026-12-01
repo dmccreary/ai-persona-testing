@@ -3,7 +3,7 @@ title: "Hallucination Detection Workbench"
 description: "Validate model statements by tracing each factual claim to supplied context, external evidence, or an explicit persona interpretation."
 status: deployed
 quality_score: 98
-image: /sims/hallucination-detection-workbench/hallucination-detection-workbench.png
+image: sims/hallucination-detection-workbench/hallucination-detection-workbench.png
 og:image: /sims/hallucination-detection-workbench/hallucination-detection-workbench.png
 twitter:image: /sims/hallucination-detection-workbench/hallucination-detection-workbench.png
 social:

@@ -3,7 +3,7 @@ title: "Research Dialogue Practice Studio"
 description: "Practice selecting neutral, open, probing, adversarial, and follow-up questions while maintaining persona fidelity and evidence boundaries."
 status: deployed
 quality_score: 98
-image: /sims/research-dialogue-studio/research-dialogue-studio.png
+image: sims/research-dialogue-studio/research-dialogue-studio.png
 og:image: /sims/research-dialogue-studio/research-dialogue-studio.png
 twitter:image: /sims/research-dialogue-studio/research-dialogue-studio.png
 social:

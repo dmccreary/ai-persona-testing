@@ -3,7 +3,7 @@ title: "Message Element Testing Lab"
 description: "Evaluate taglines, headlines, and calls to action in isolation and context across personas and journey stages."
 status: deployed
 quality_score: 98
-image: /sims/message-element-testing/message-element-testing.png
+image: sims/message-element-testing/message-element-testing.png
 og:image: /sims/message-element-testing/message-element-testing.png
 twitter:image: /sims/message-element-testing/message-element-testing.png
 social:

@@ -3,7 +3,7 @@ title: "Persona Evidence Layer Builder"
 description: "Classify research statements as behavior, preference, attitude, value, belief, demographic, psychographic, background, or context and connect each statement to evidence."
 status: deployed
 quality_score: 98
-image: /sims/persona-evidence-layer-builder/persona-evidence-layer-builder.png
+image: sims/persona-evidence-layer-builder/persona-evidence-layer-builder.png
 og:image: /sims/persona-evidence-layer-builder/persona-evidence-layer-builder.png
 twitter:image: /sims/persona-evidence-layer-builder/persona-evidence-layer-builder.png
 social:

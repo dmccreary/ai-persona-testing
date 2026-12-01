@@ -3,7 +3,7 @@ title: "Trigger-to-Decision Journey Simulator"
 description: "Demonstrate how purchase triggers, barriers, decision criteria, evidence, and stakeholder approval alter a buying path."
 status: deployed
 quality_score: 98
-image: /sims/trigger-decision-journey/trigger-decision-journey.png
+image: sims/trigger-decision-journey/trigger-decision-journey.png
 og:image: /sims/trigger-decision-journey/trigger-decision-journey.png
 twitter:image: /sims/trigger-decision-journey/trigger-decision-journey.png
 social:

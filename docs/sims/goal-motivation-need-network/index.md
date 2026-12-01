@@ -3,7 +3,7 @@ title: "Goal\u2013Motivation\u2013Need Network"
 description: "Construct a traceable network connecting persona goals to motivations, needs, context, behaviors, and marketing evidence."
 status: deployed
 quality_score: 100
-image: /sims/goal-motivation-need-network/goal-motivation-need-network.png
+image: sims/goal-motivation-need-network/goal-motivation-need-network.png
 og:image: /sims/goal-motivation-need-network/goal-motivation-need-network.png
 twitter:image: /sims/goal-motivation-need-network/goal-motivation-need-network.png
 social:

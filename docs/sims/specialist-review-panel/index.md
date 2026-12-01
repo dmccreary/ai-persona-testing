@@ -3,7 +3,7 @@ title: "Specialist Review Panel"
 description: "Use distinct specialist lenses to review one marketing asset while preserving evidence, scope, disagreement, and human authority."
 status: deployed
 quality_score: 98
-image: /sims/specialist-review-panel/specialist-review-panel.png
+image: sims/specialist-review-panel/specialist-review-panel.png
 og:image: /sims/specialist-review-panel/specialist-review-panel.png
 twitter:image: /sims/specialist-review-panel/specialist-review-panel.png
 social:

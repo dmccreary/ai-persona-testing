@@ -3,7 +3,7 @@ title: "Gap, Signal, and Confusion Map"
 description: "Attribute messaging gaps, credibility gaps, trust signals, and confusion points to specific asset evidence, persona context, and consequences."
 status: deployed
 quality_score: 100
-image: /sims/gap-signal-confusion-map/gap-signal-confusion-map.png
+image: sims/gap-signal-confusion-map/gap-signal-confusion-map.png
 og:image: /sims/gap-signal-confusion-map/gap-signal-confusion-map.png
 twitter:image: /sims/gap-signal-confusion-map/gap-signal-confusion-map.png
 social:

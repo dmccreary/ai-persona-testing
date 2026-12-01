@@ -3,7 +3,7 @@ title: "Evidence-Grounded Journey Mapper"
 description: "Construct a customer journey connecting stages, jobs, outcomes, contexts, touchpoints, forces, evidence, and alternative paths."
 status: deployed
 quality_score: 98
-image: /sims/evidence-grounded-journey/evidence-grounded-journey.png
+image: sims/evidence-grounded-journey/evidence-grounded-journey.png
 og:image: /sims/evidence-grounded-journey/evidence-grounded-journey.png
 twitter:image: /sims/evidence-grounded-journey/evidence-grounded-journey.png
 social:

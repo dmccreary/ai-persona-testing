@@ -3,7 +3,7 @@ title: "Context Shift Response Explorer"
 description: "Explain how changing task, device, time pressure, journey stage, and decision stakes can change a persona's evaluation without changing its core profile."
 status: deployed
 quality_score: 98
-image: /sims/context-shift-response/context-shift-response.png
+image: sims/context-shift-response/context-shift-response.png
 og:image: /sims/context-shift-response/context-shift-response.png
 twitter:image: /sims/context-shift-response/context-shift-response.png
 social:

@@ -3,7 +3,7 @@ title: "Evaluation Framework Builder"
 description: "Design an evaluation framework linking decision, audience, context, criteria, dimensions, evidence, scoring, confidence, and action."
 status: deployed
 quality_score: 98
-image: /sims/evaluation-framework-builder/evaluation-framework-builder.png
+image: sims/evaluation-framework-builder/evaluation-framework-builder.png
 og:image: /sims/evaluation-framework-builder/evaluation-framework-builder.png
 twitter:image: /sims/evaluation-framework-builder/evaluation-framework-builder.png
 social:

@@ -3,7 +3,7 @@ title: "Neutral Moderation Practice Lab"
 description: "Practice neutral moderation by selecting balanced questions, allocating turns, requesting evidence, and summarizing disagreement without steering."
 status: deployed
 quality_score: 98
-image: /sims/neutral-moderation-practice/neutral-moderation-practice.png
+image: sims/neutral-moderation-practice/neutral-moderation-practice.png
 og:image: /sims/neutral-moderation-practice/neutral-moderation-practice.png
 twitter:image: /sims/neutral-moderation-practice/neutral-moderation-practice.png
 social:

@@ -3,7 +3,7 @@ title: "Prompt Chain Trace Explorer"
 description: "Examine how data, evidence, uncertainty, and errors move through a multi-stage prompt chain."
 status: deployed
 quality_score: 98
-image: /sims/prompt-chain-trace/prompt-chain-trace.png
+image: sims/prompt-chain-trace/prompt-chain-trace.png
 og:image: /sims/prompt-chain-trace/prompt-chain-trace.png
 twitter:image: /sims/prompt-chain-trace/prompt-chain-trace.png
 social:

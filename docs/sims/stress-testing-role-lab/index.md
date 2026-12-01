@@ -3,7 +3,7 @@ title: "Stress-Testing Role Lab"
 description: "Differentiate negative, edge-case, adversarial, and skeptical persona roles and select the correct role for a research risk."
 status: deployed
 quality_score: 98
-image: /sims/stress-testing-role-lab/stress-testing-role-lab.png
+image: sims/stress-testing-role-lab/stress-testing-role-lab.png
 og:image: /sims/stress-testing-role-lab/stress-testing-role-lab.png
 twitter:image: /sims/stress-testing-role-lab/stress-testing-role-lab.png
 social:

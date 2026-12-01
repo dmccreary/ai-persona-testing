@@ -3,7 +3,7 @@ title: "Evidence-Preserving Synthesis Workbench"
 description: "Synthesize multi-agent findings while preserving citations, minority opinions, conflicts, uncertainty, and distinct expert critique."
 status: deployed
 quality_score: 98
-image: /sims/evidence-synthesis-workbench/evidence-synthesis-workbench.png
+image: sims/evidence-synthesis-workbench/evidence-synthesis-workbench.png
 og:image: /sims/evidence-synthesis-workbench/evidence-synthesis-workbench.png
 twitter:image: /sims/evidence-synthesis-workbench/evidence-synthesis-workbench.png
 social:

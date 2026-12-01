@@ -3,7 +3,7 @@ title: "Switching Forces Balance Lab"
 description: "Examine how push, pull, habit, and anxiety forces combine to produce switching, delay, or retention."
 status: deployed
 quality_score: 98
-image: /sims/switching-forces-balance/switching-forces-balance.png
+image: sims/switching-forces-balance/switching-forces-balance.png
 og:image: /sims/switching-forces-balance/switching-forces-balance.png
 twitter:image: /sims/switching-forces-balance/switching-forces-balance.png
 social:

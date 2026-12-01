@@ -3,7 +3,7 @@ title: "Complete Evaluation Graph Schema"
 description: "Construct a complete evaluation schema connecting persona, asset, goal, pain point, reaction, criterion, evidence, finding, risk, recommendation, decision, implementation, and outcome nodes."
 status: deployed
 quality_score: 100
-image: /sims/complete-evaluation-graph-schema/complete-evaluation-graph-schema.png
+image: sims/complete-evaluation-graph-schema/complete-evaluation-graph-schema.png
 og:image: /sims/complete-evaluation-graph-schema/complete-evaluation-graph-schema.png
 twitter:image: /sims/complete-evaluation-graph-schema/complete-evaluation-graph-schema.png
 social:

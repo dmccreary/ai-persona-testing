@@ -3,7 +3,7 @@ title: "Persona Portfolio Balancer"
 description: "Design a persona portfolio that balances primary, secondary, negative, edge-case, adversarial, international, accessibility, and customer-state perspectives."
 status: deployed
 quality_score: 98
-image: /sims/persona-portfolio-balancer/persona-portfolio-balancer.png
+image: sims/persona-portfolio-balancer/persona-portfolio-balancer.png
 og:image: /sims/persona-portfolio-balancer/persona-portfolio-balancer.png
 twitter:image: /sims/persona-portfolio-balancer/persona-portfolio-balancer.png
 social:

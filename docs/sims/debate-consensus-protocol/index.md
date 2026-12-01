@@ -3,7 +3,7 @@ title: "Debate and Consensus Protocol Simulator"
 description: "Execute a debate protocol that preserves evidence, balanced turns, rational updating, minority positions, and unresolved disagreement."
 status: deployed
 quality_score: 98
-image: /sims/debate-consensus-protocol/debate-consensus-protocol.png
+image: sims/debate-consensus-protocol/debate-consensus-protocol.png
 og:image: /sims/debate-consensus-protocol/debate-consensus-protocol.png
 twitter:image: /sims/debate-consensus-protocol/debate-consensus-protocol.png
 social:
