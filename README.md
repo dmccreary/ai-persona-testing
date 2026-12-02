@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/ai-persona-testing/)
 [![Build with Codex 5.5](https://img.shields.io/badge/Build%20with-Codex%205.5-000000?logo=openai&logoColor=white)](https://openai.com/codex/)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
@@ -69,13 +70,16 @@ cd ai-persona-testing
 
 ## Installation
 
-Create and activate a virtual environment, then install Material for MkDocs:
+Create and activate a virtual environment, then install Material for MkDocs
+(this project also builds with Zensical, the Rust-based successor to MkDocs
+from the same team):
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install mkdocs-material
+python -m pip install mkdocs-material   # the established builder
+python -m pip install zensical          # the new one
 ```
 
 ### Build and Serve Locally
@@ -84,23 +88,23 @@ Build the static site:
 
 ```bash
 mkdocs build --strict
+# or: zensical build -s
 ```
 
 Start the development server with live reload:
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open [http://localhost:8000](http://localhost:8000) in a browser.
 
 ### Deploy to GitHub Pages
 
-Maintainers can build and publish the current branch with:
-
-```bash
-mkdocs gh-deploy
-```
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Usage
 
@@ -171,6 +175,8 @@ This project builds on open-source tools and learning communities, including:
 
 - [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
   for site generation and presentation
+
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 
 - [p5.js](https://p5js.org/), [Chart.js](https://www.chartjs.org/), and
   [vis-network](https://visjs.github.io/vis-network/docs/network/) for interactive learning experiences
